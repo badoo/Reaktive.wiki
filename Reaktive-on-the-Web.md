@@ -4,3 +4,6 @@
 
 ## Talks
 * [Kotlin/Everywhere Minsk — Reaktive: реактивное программирование в Kotlin Multiplatform](https://youtu.be/DJalTyA3p_w) (Ru)
+
+## Podcasts
+* [Interview](https://soundcloud.com/android_broadcast/android-broadcast-reaktive-na-kotlin-multiplatform) with @arkivanov and @CherryPerry by [Android Broadcast](https://soundcloud.com/android_broadcast) (Ru)
